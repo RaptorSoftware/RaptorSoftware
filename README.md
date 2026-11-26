@@ -14,7 +14,6 @@ role:      Information Security student → Security Specialist
 focus:     [pentest, security audit, network defense, secure development]
 also:      [sysadmin, network engineering, software development]
 languages: {russian: native, english: B1, german: A2}
-status:    open to full-time roles · remote or on-site
 ```
 
 ### `0x01` &nbsp;arsenal
