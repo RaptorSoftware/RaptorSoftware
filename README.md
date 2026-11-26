@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Kali-style terminal: SHELLB1T banner, the id command and a mock nmap scan whose open ports list my skills">
+  <img src="assets/radar.svg" width="100%" alt="Animated SOC perimeter monitor: a radar sweep lighting up hosts around the ShellB1T sensor, live stats, traffic and a tail of security events">
 </div>
 
 <br>
